@@ -1,20 +1,20 @@
 // 原神成就数据库（由 tools/build-data.mjs 自动生成，请勿手工修改）
-// 数据来源: dvaJi/genshin-data (release 0.65.1)
+// 数据来源: dvaJi/genshin-data (release 0.66.0)
 // 游戏版本: （未知，请手动补）「无神怜爱的雪国」
-// 上游更新时间: 2026-11-05
-// 生成时间: 2026-11-05
+// 上游更新时间: 2026-12-17
+// 生成时间: 2026-12-17
 // 已剔除: 84517 —— 游戏内从未实装（上游数据源仍保留该条目）
 //         剔除名单见 tools/build-data.mjs 的 EXCLUDE_IDS
-// 成就总数: 1909 项 / 75 个合辑 / 14455 原石
+// 成就总数: 1923 项 / 75 个合辑 / 14535 原石
 ACHIEVEMENTS_META = {
   gameVersion: "",
   gameVersionName: "无神怜爱的雪国",
-  dataVersion: "0.65.1",
+  dataVersion: "0.66.0",
   source: "dvaJi/genshin-data",
-  sourceUpdatedAt: "2026-11-05",
-  generatedAt: "2026-11-05",
-  total: 1909,
-  totalReward: 14455
+  sourceUpdatedAt: "2026-12-17",
+  generatedAt: "2026-12-17",
+  total: 1923,
+  totalReward: 14535
 };
 
 const ACHIEVEMENTS = {
@@ -646,6 +646,7 @@ const ACHIEVEMENTS = {
         { key: "81753", name: "映照死亡的厅堂", desc: "抵达如翼的山峰之中，巨兽陨骨之底。", reward: 5, hidden: true, order: 1753 },
         { key: "81755", name: "特使驾到", desc: "完成「冰宫密令·其二」。", reward: 5, hidden: false, order: 1755 },
         { key: "81756", name: "铁树开花", desc: "令晶矿之树得以在暗无天日处成长。", reward: 5, hidden: true, order: 1756 },
+        { key: "81757", name: "女皇的棋局", desc: "完成「冰宫密令·其三」。", reward: 5, hidden: false, order: 1757 },
         { key: "82008", name: "无坚不摧", desc: "在无相之岩复苏前，击碎所有复苏岩柱。", reward: 10, hidden: true, order: 2008 },
         { key: "82009", name: "棱镜计划", desc: "在无相之雷复苏前，摧毁所有复苏棱镜。", reward: 10, hidden: true, order: 2009 },
         { key: "82010", name: "「这风晶蝶还蛮大的」", desc: "在无相之风复苏前，吸收所有风之晶球。", reward: 10, hidden: true, order: 2010 },
@@ -751,6 +752,9 @@ const ACHIEVEMENTS = {
         { key: "82311", name: "「骏狮坠落」", desc: "在嵌合翼骏狮处于「驱风」状态时，通过击破全部的风球，将其击落。", reward: 5, hidden: true, v: "7.0", order: 2311 },
         { key: "82312", name: "「热情如火」", desc: "在仅使用火元素攻击的情况下，破除游雪的护刃的「冰棺」。", reward: 5, hidden: true, order: 2312 },
         { key: "82313", name: "其饮尚温…", desc: "在浪涛锚定者处于奋勇状态时，将其击败…", reward: 5, hidden: true, order: 2313 },
+        { key: "82314", name: "不要轻易发怒…", desc: "在嵌合海盘兽进入「极怒态」前，将其击败。", reward: 5, hidden: true, order: 2314 },
+        { key: "82315", name: "404 Not Found", desc: "在永恒超验统辖矩阵启动协议前，破坏所有光塑立方。", reward: 5, hidden: true, order: 2315 },
+        { key: "82316", name: "我的名字叫无人…", desc: "在完成一次挑战的过程中，不曾让永恒超验统辖矩阵成功降下惩罚。", reward: 5, hidden: true, order: 2316 },
         { key: "84000", name: "漫长旅途的开端", desc: "完成蒙德的魔神任务。", reward: 20, hidden: true, order: 4001 },
         { key: "84001", name: "捕风的异乡人", desc: "完成「捕风的异乡人」。", reward: 10, hidden: true, order: 4002 },
         { key: "84002", name: "为了没有眼泪的明天", desc: "完成「为了没有眼泪的明天」。", reward: 10, hidden: true, order: 4003 },
@@ -1044,6 +1048,16 @@ const ACHIEVEMENTS = {
         { key: "84413", name: "胜利缔造的宝物", desc: "完成有关「战争」的「僭续试炼」。", reward: 5, hidden: true, order: 5188 },
         { key: "84414", name: "并非爱的诅咒", desc: "完成有关「慈爱」的「僭续试炼」。", reward: 5, hidden: true, order: 5189 },
         { key: "84415", name: "寄自彼岸的昨日", desc: "完成「寄自彼岸的昨日」。", reward: 10, hidden: true, order: 5190 },
+        { key: "84422", name: "武装列车在前进", desc: "击退袭击至冬全境的兽潮。", reward: 5, hidden: true, order: 5191 },
+        { key: "84423", name: "叽里咕噜大作战", desc: "留给我们的时间不多了…", reward: 5, hidden: true, order: 5192 },
+        { key: "84424", name: "神圣的牺牲", desc: "那将是为了整个至冬的愿望。", reward: 5, hidden: true, order: 5193 },
+        { key: "84425", name: "致无垢的黎明", desc: "完成「致无垢的黎明」。", reward: 10, hidden: true, order: 5194 },
+        { key: "84416", name: "他走过的道路", desc: "通过第三降临者的视角知晓了真相。", reward: 5, hidden: true, order: 5195 },
+        { key: "84417", name: "「另一种命运」", desc: "见证命运的另一种可能…", reward: 5, hidden: true, order: 5196 },
+        { key: "84418", name: "不再被神离弃的人们", desc: "「慈爱」的力量会超越一切诅咒。", reward: 5, hidden: true, order: 5197 },
+        { key: "84419", name: "神明亦会流血", desc: "以弑神的箭矢击落神明。", reward: 5, hidden: true, order: 5198 },
+        { key: "84420", name: "自新世界", desc: "在新的旅途再会吧。", reward: 5, hidden: true, order: 5199 },
+        { key: "84421", name: "她所眷爱的世界", desc: "完成「她所眷爱的世界」。", reward: 10, hidden: true, order: 5200 },
         { key: "84155", name: "途中的见闻", desc: "见证一次逸闻。", reward: 5, hidden: true, order: 7900 },
         { key: "86115", name: "穿花衣的吹笛人", desc: "呀吼，呀吼，呀吼，呀吼…", reward: 5, hidden: true, order: 9112 },
         { key: "86116", name: "密米尔之泉", desc: "拿走你想要的吧，只要你付得起它的价格…", reward: 5, hidden: true, order: 9113 },
